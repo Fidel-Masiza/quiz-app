@@ -24,3 +24,5 @@ yarn-error.log*
 /backend/accounts/__pycache__/
 /backend/quiz/__pycache__/
 /backend/quiz_app/__pycache__/
+config.bat
+node_modules
